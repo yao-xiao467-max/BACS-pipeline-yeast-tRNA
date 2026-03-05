@@ -141,8 +141,6 @@ Required files and folders in working directory(demo):
 * `sacCer3_tRNAs_Merged.fa` (reference FASTA used in Step 1 and 2)
 * `sacCer3_tRNA_position.xlsx` (tRNA position table used in Step 2)
 
----
-
 #### `pool_Y9.csv`: sample sheet usage
 
 ```text
@@ -165,8 +163,6 @@ demo_BA1,ATTACTCG,TAAGATTA
 
 Reference is recommended to add the CCA tail, and add N20 in the 5' and 3' of each reference.
 
----
-
 #### FASTQ naming rule (required by Step 1)
 
 Step 1 expects paired-end FASTQ files named as:
@@ -183,16 +179,15 @@ If your FASTQ filenames are different, you need to edit the Step 1 script (`tRNA
 
    * `${RAWFASTQ_SOURCE}/${SAMPLE_NAME}_R1_001.fastq.gz`
    * `${RAWFASTQ_SOURCE}/${SAMPLE_NAME}_R2_001.fastq.gz`
----
 
-## Build the bowtie2 index (Step 0)
+---
+## Step 0. Build the bowtie2 index
 
 ```bash
 cd ~/BACS_demo
 mkdir -p sacCer3_tRNAs_Merged
 bowtie2-build sacCer3_tRNAs_Merged.fa sacCer3_tRNAs_Merged/sacCer3_tRNAs_Merged
 ```
-
 ---
 
 ## Step 1. Pre-processing & mapping (FASTQ → UMI-deduplicated BAM)
