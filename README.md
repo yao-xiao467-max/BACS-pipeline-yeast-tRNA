@@ -1,4 +1,4 @@
-# BACS demo pipeline (For yeast tRNA)
+# BACS pipeline (For yeast tRNA)
 
 This repository documents our BACS workflow for pseudouridine (Ψ) profiling of *S. cerevisiae* tRNAs and provides a **minimal, runnable demo** for verification / reproducibility checks (not intended for large-scale production runs).
 
