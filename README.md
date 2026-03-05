@@ -204,14 +204,15 @@ If your FASTQ filenames are different, you need to edit the Step 1 script (`tRNA
 
   * `ADAPTER_SEQ=AGATCGGAAGAGCACACGTCTGAA`
 * Read structure / UMI extraction pattern (regex):
-
-  * `UMI="^(?P<umi_1>.{15})(?P<discard_1>TCGACTCGAC).*(?P<discard_2>GATATCGTCAAGATCGGA)$"`
+```bash
+   `UMI="^(?P<umi_1>.{15})(?P<discard_1>TCGACTCGAC).*(?P<discard_2>GATATCGTCAAGATCGGA)$"`
+```
 * Minimum insert length (default): `MIN_INSERT=15`
 
 * MAPQ filter can be adjusted as your own desire:
-
+```bash
   * `samtools view -bS -F 4 -q 1 mapped_${MIN_INSERT}/${SAMPLE}.sam > mapped_${MIN_INSERT}/${SAMPLE}.bam`
-
+```
 **Outputs created by Step 1**
 
 * `clipped/` (fastp outputs + UMI-extracted FASTQ)
