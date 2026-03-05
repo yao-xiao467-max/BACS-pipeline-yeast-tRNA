@@ -336,8 +336,6 @@ samtools idxstats dedup_${MIN_INSERT}/${SAMPLE}_dedup_sorted.bam > dedup_${MIN_I
 * Iterates over each reference tRNA (FASTA record) and generates a pysam pileup.
 * For each reference position, it counts:Base counts: `A`, `T`, `C`, `G`, and `total`. Event counts: `misincorporation`, `deletion`, and `insertion`. Then computes per-position rates: `misincorporation_rate = misincorporation / total * 100`, `deletion_rate = deletion / total * 100`, * `RTstop` (a coverage-drop metric computed from a local window; see `RTstop_count()` in the script). These information can be visualize for each tRNA.
 
----
-
 ### Note 1 — How `sacCer3_tRNA_position.xlsx` is used (and how the “offset” works)
 
 Inside `tRNA_base_pos()`, the script assumes the position table contains **two mirrored blocks of columns**:
@@ -352,8 +350,6 @@ For a given pileup reference coordinate `genome_position = pileupcolumn.pos`, th
 * For `tRNA-His` only, `offset = 20` (this allows the special **-1** position to be represented)
 
 The script searches the second half of the table to find the posID. If it finds a match, it then takes the value at the same column position in the first half as the corresponding base/position label. So the two halves must be perfectly paired: column 1 in the first half matches column 1 in the second half, column 2 matches column 2, and so on. If this alignment is off, the script will assign wrong tRNA positions.
-
----
 
 ### Run Step 2
 
