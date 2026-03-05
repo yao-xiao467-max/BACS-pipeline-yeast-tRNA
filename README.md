@@ -143,16 +143,6 @@ Required files and folders in working directory(demo):
 
 ---
 
-#### Build the bowtie2 index (Step 0)
-
-```bash
-cd ~/BACS_demo
-mkdir -p sacCer3_tRNAs_Merged
-bowtie2-build sacCer3_tRNAs_Merged.fa sacCer3_tRNAs_Merged/sacCer3_tRNAs_Merged
-```
-
----
-
 #### `pool_Y9.csv`: sample sheet usage
 
 ```text
@@ -193,8 +183,19 @@ If your FASTQ filenames are different, you need to edit the Step 1 script (`tRNA
 
    * `${RAWFASTQ_SOURCE}/${SAMPLE_NAME}_R1_001.fastq.gz`
    * `${RAWFASTQ_SOURCE}/${SAMPLE_NAME}_R2_001.fastq.gz`
+---
 
-#### Step 1. Pre-processing & mapping (FASTQ → UMI-deduplicated BAM)
+## Build the bowtie2 index (Step 0)
+
+```bash
+cd ~/BACS_demo
+mkdir -p sacCer3_tRNAs_Merged
+bowtie2-build sacCer3_tRNAs_Merged.fa sacCer3_tRNAs_Merged/sacCer3_tRNAs_Merged
+```
+
+---
+
+## Step 1. Pre-processing & mapping (FASTQ → UMI-deduplicated BAM)
 
 **Key variables to edit (if needed)**
 
@@ -223,8 +224,6 @@ If your FASTQ filenames are different, you need to edit the Step 1 script (`tRNA
 For the demo sample `demo_BA1`, the main output used in Step 2 is:
 
 * `dedup_15/demo_BA1_dedup_sorted.bam` and `dedup_15/demo_BA1_dedup_sorted.bam.bai`
-
----
 
 ##### 1.1 Error correction (fastp; paired-end)
 
