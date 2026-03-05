@@ -459,7 +459,7 @@ Rscript Filter_spreadsheet.R
 
 ## License
 
-* MIT License. See LICENSE.
+* MIT License. See `LICENSE`.
 
 ---
 
