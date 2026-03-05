@@ -200,13 +200,13 @@ bowtie2-build sacCer3_tRNAs_Merged.fa sacCer3_tRNAs_Merged/sacCer3_tRNAs_Merged
   * `ADAPTER_SEQ=AGATCGGAAGAGCACACGTCTGAA`
 * Read structure / UMI extraction pattern (regex):
 ```bash
-   `UMI="^(?P<umi_1>.{15})(?P<discard_1>TCGACTCGAC).*(?P<discard_2>GATATCGTCAAGATCGGA)$"`
+   UMI="^(?P<umi_1>.{15})(?P<discard_1>TCGACTCGAC).*(?P<discard_2>GATATCGTCAAGATCGGA)$"
 ```
 * Minimum insert length (default): `MIN_INSERT=15`
 
 * MAPQ filter can be adjusted as your own desire:
 ```bash
-  * `samtools view -bS -F 4 -q 1 mapped_${MIN_INSERT}/${SAMPLE}.sam > mapped_${MIN_INSERT}/${SAMPLE}.bam`
+  * samtools view -bS -F 4 -q 1 mapped_${MIN_INSERT}/${SAMPLE}.sam > mapped_${MIN_INSERT}/${SAMPLE}.bam
 ```
 **Outputs created by Step 1**
 
