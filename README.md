@@ -118,7 +118,7 @@ python ~/BACS_demo/tRNAseq_count_SC.py \
 Before running, edit `Filter_spreadsheet.R` and set a valid working directory (e.g. change `setwd("")` to your path, and ensure the demo CSV files are in that folder).
 
 ```bash
-Rscript ${WORKDIR}/Filter_spreadsheet.R
+Rscript Filter_spreadsheet.R
 ```
 
 ---
@@ -127,7 +127,7 @@ Rscript ${WORKDIR}/Filter_spreadsheet.R
 
 #### Folder layout and required inputs
 
-By default, the Step 1 script uses `WORKING_DIR="$HOME/BACS_demo"`. Therefore, we recommend placing this repository under `~/BACS_demo` and running commands from that directory. Even Step 1 script is slurm script, but still compatiable for Linux system.
+By default, the Step 1 script uses `WORKING_DIR="$HOME/BACS_demo"`. Therefore, we recommend placing this repository under `~/BACS_demo` and running commands from that directory. Although Step 1 is written as a SLURM job script, it can also be run on a regular Linux machine by setting 'SLURM_ARRAY_TASK_ID' manually.
 
 Required files and folders in working directory(demo):
 
