@@ -108,7 +108,7 @@ bash tRNAseq_script_BACS.slurm
 ```bash
 python ~/BACS_demo/tRNAseq_count_SC.py \
   -f ~/BACS_demo/dedup_15/demo_BA1_dedup_sorted.bam \
-  -o demo_BA1_pileup_out \
+  -o ~/BACS_demo/demo_BA1_pileup_out \
   -g ~/BACS_demo/sacCer3_tRNAs_Merged.fa \
   -tp ~/BACS_demo/sacCer3_tRNA_position.xlsx
 ```
@@ -355,7 +355,7 @@ The script searches the second half of the table to find the `posID`. If it find
 ```bash
 python ~/BACS_demo/tRNAseq_count_SC.py \
   -f ~/BACS_demo/dedup_15/demo_BA1_dedup_sorted.bam \
-  -o demo_BA1_pileup_out \
+  -o ~/BACS_demo/demo_BA1_pileup_out \
   -g ~/BACS_demo/sacCer3_tRNAs_Merged.fa \
   -tp ~/BACS_demo/sacCer3_tRNA_position.xlsx
 ```
