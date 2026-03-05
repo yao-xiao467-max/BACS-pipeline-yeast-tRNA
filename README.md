@@ -127,7 +127,7 @@ Rscript Filter_spreadsheet.R
 
 #### Folder layout and required inputs
 
-By default, the Step 1 script uses `WORKING_DIR="$HOME/BACS_demo"`. Therefore, we recommend placing this repository under `~/BACS_demo` and running commands from that directory. Although Step 1 is written as a SLURM job script, it can also be run on a regular Linux machine by setting 'SLURM_ARRAY_TASK_ID' manually.
+By default, the Step 1 script uses `WORKING_DIR="$HOME/BACS_demo"`. Therefore, we recommend placing this repository under `~/BACS_demo` and running commands from that directory. Although Step 1 is written as a SLURM job script, it can also be run on a regular Linux machine by setting `SLURM_ARRAY_TASK_ID` manually.
 
 Required files and folders in working directory(demo):
 
