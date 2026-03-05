@@ -106,12 +106,11 @@ bash tRNAseq_script_BACS.slurm
 ### Step 2. Pileup / misincorporation table (BAM → per-position CSV + plot)
 
 ```bash
-WORKDIR=~/BACS_demo
-python ${WORKDIR}/tRNAseq_count_SC.py \
-  -f ${WORKDIR}/dedup_15/demo_BA1_dedup_sorted.bam \
+python ~/BACS_demo/tRNAseq_count_SC.py \
+  -f ~/BACS_demo/dedup_15/demo_BA1_dedup_sorted.bam \
   -o demo_BA1_pileup_out \
-  -g ${WORKDIR}/sacCer3_tRNAs_Merged.fa \
-  -tp ${WORKDIR}/sacCer3_tRNA_position.xlsx
+  -g ~/BACS_demo/sacCer3_tRNAs_Merged.fa \
+  -tp ~/BACS_demo/sacCer3_tRNA_position.xlsx
 ```
 
 ### Step 3. Site filtering & spreadsheet output (CSV → final Ψ table)
@@ -347,11 +346,11 @@ The script searches the second half of the table to find the `posID`. If it find
 ### Run Step 2
 
 ```bash
-python tRNAseq_count_SC.py \
-  -f ${WORKDIR}/dedup_15/demo_BA1_dedup_sorted.bam \
+python ~/BACS_demo/tRNAseq_count_SC.py \
+  -f ~/BACS_demo/dedup_15/demo_BA1_dedup_sorted.bam \
   -o demo_BA1_pileup_out \
-  -g ${WORKDIR}/sacCer3_tRNAs_Merged.fa \
-  -tp ${WORKDIR}/sacCer3_tRNA_position.xlsx
+  -g ~/BACS_demo/sacCer3_tRNAs_Merged.fa \
+  -tp ~/BACS_demo/sacCer3_tRNA_position.xlsx
 ```
 ---
 
