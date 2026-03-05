@@ -319,7 +319,7 @@ samtools sort -o dedup_${MIN_INSERT}/${SAMPLE}_dedup_sorted.bam dedup_${MIN_INSE
 samtools index dedup_${MIN_INSERT}/${SAMPLE}_dedup_sorted.bam
 samtools idxstats dedup_${MIN_INSERT}/${SAMPLE}_dedup_sorted.bam > dedup_${MIN_INSERT}/${SAMPLE}_idxstats.txt
 ```
-
+---
 
 ## Step 2. Pileup / misincorporation summary (BAM → per-position CSV + plot)
 
@@ -355,9 +355,6 @@ The script searches the second half of the table to find the posID. If it finds 
 
 ---
 
-
----
-
 ### Run Step 2
 
 ```bash
@@ -367,7 +364,6 @@ python tRNAseq_count_SC.py \
   -g sacCer3_tRNAs_Merged.fa \
   -tp sacCer3_tRNA_position.xlsx
 ```
-
 ---
 
 ## Step 3. Site filtering & spreadsheet output (CSV → final Ψ table)
