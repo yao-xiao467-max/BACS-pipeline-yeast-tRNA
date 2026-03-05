@@ -72,25 +72,6 @@ All primers and adapters are listed in **Table S7**.
 
 ---
 
-## Installation
-
-### Option A: conda (recommended)
-
-```bash
-conda create -n bacs_demo -c conda-forge -c bioconda \
-  python=3.8 pysam=0.22.0 pandas numpy biopython matplotlib \
-  r-base=4.3.3 r-dplyr r-readr r-tidyr r-stringr \
-  fastp=0.23.4 umi-tools=1.1.5 seqkit=2.3.0 bowtie2=2.5.2 samtools=1.19.2
-
-conda activate bacs_demo
-```
-
-### Option B: manual installation
-
-Install each tool on your system and confirm they are available in `PATH`.
-
----
-
 ## How to run (demo and your own data)
 
 ### Quickstart (demo)
