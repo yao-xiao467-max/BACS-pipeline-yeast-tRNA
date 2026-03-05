@@ -119,8 +119,7 @@ python ${WORKDIR}/tRNAseq_count_SC.py \
 Before running, edit `Filter_spreadsheet_demo.R` and set a valid working directory (e.g. change `setwd("")` to your path, and ensure the demo CSV files are in that folder).
 
 ```bash
-WORKDIR=~/BACS_demo
-Rscript ${WORKDIR}/Filter_spreadsheet_demo.R
+Rscript ${WORKDIR}/Filter_spreadsheet.R
 ```
 
 ---
@@ -358,7 +357,7 @@ python tRNAseq_count_SC.py \
 
 ## Step 3. Site filtering & spreadsheet output (CSV → final Ψ table)
 
-**Script:** `Filter_spreadsheet_demo.R`
+**Script:** `Filter_spreadsheet.R`
 
 **Required inputs:**
 
@@ -445,7 +444,7 @@ convert_to_psi <- function(t2c_pct, sample) {
 Before running: set a valid `setwd(...)` in the script (or run from the folder containing the input CSV files).
 
 ```bash
-Rscript Filter_spreadsheet_demo.R
+Rscript Filter_spreadsheet.R
 ```
 
 ---
