@@ -206,7 +206,7 @@ bowtie2-build sacCer3_tRNAs_Merged.fa sacCer3_tRNAs_Merged/sacCer3_tRNAs_Merged
 
 * MAPQ filter can be adjusted as your own desire:
 ```bash
-  * samtools view -bS -F 4 -q 1 mapped_${MIN_INSERT}/${SAMPLE}.sam > mapped_${MIN_INSERT}/${SAMPLE}.bam
+  samtools view -bS -F 4 -q 1 mapped_${MIN_INSERT}/${SAMPLE}.sam > mapped_${MIN_INSERT}/${SAMPLE}.bam
 ```
 **Outputs created by Step 1**
 
