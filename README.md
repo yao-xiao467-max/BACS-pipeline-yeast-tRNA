@@ -26,7 +26,7 @@ All primers and adapters are listed in **Table S7**.
 
 **Step 3. Site filtering & spreadsheet output (CSV → final Ψ table)**
 
-* Script: `Filter_spreadsheet_demo.R`
+* Script: `Filter_spreadsheet.R`
 * Demo input: `Demo_Y-BA1.csv`, `Demo_Y-BA2.csv`, `Demo_Y-BA3.csv`, `Demo_Y-NC1.csv`, `Demo_Y-NC2.csv`, `Demo_Y-NC3.csv`
 * Runtime (demo): near-instant on a typical personal computer
 
