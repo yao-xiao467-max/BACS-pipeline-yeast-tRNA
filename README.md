@@ -2,7 +2,7 @@
 
 This repository documents our BACS workflow for pseudouridine (Ψ) profiling of *S. cerevisiae* tRNAs and provides a **minimal, runnable demo** for verification / reproducibility checks (not intended for large-scale production runs).
 
-The core BACS chemical strategy was originally introduced by **Xu et al., 2024**. In addition, some implementation details in this pipeline, including the **bowtie2 alignment settings**, were adapted from that work. The end-to-end workflow and scripts in this repository were **developed and optimized in the Suzuki lab by Dr. Akichika**.
+The core BACS chemical strategy was originally introduced by **Xu et al., 2024**. In addition, some implementation details in this pipeline, including the **bowtie2 alignment settings**, were adapted from that work. Step 1 and Step 2 of this pipeline were originally developed in the Suzuki lab by **Dr. Akichika**, and were modified by **Xiao Yao**. Step 3 was implemented by **Xiao Yao**.
 
 All primers and adapters are listed in **Table S7**.
 
