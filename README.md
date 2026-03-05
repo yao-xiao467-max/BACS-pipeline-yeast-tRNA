@@ -455,7 +455,7 @@ Rscript Filter_spreadsheet.R
 
 ## Citation
 
-* (Please cite our paper/preprint when available.)
+*
 
 ## License
 
