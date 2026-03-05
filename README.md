@@ -127,7 +127,7 @@ Rscript ${WORKDIR}/Filter_spreadsheet.R
 
 #### Folder layout and required inputs
 
-By default, the Step 1 script uses `WORKING_DIR="$HOME/BACS_demo"`. Therefore, we recommend placing this repository under `~/BACS_demo` and running commands from that directory.
+By default, the Step 1 script uses `WORKING_DIR="$HOME/BACS_demo"`. Therefore, we recommend placing this repository under `~/BACS_demo` and running commands from that directory. Even Step 1 script is slurm script, but still compatiable for Linux system.
 
 Required files and folders in working directory(demo):
 
@@ -310,6 +310,13 @@ umi_tools dedup \
 samtools sort -o dedup_${MIN_INSERT}/${SAMPLE}_dedup_sorted.bam dedup_${MIN_INSERT}/${SAMPLE}_dedup.bam
 samtools index dedup_${MIN_INSERT}/${SAMPLE}_dedup_sorted.bam
 samtools idxstats dedup_${MIN_INSERT}/${SAMPLE}_dedup_sorted.bam > dedup_${MIN_INSERT}/${SAMPLE}_idxstats.txt
+```
+### Run Step 1
+
+```bash
+cd ~/BACS_demo
+export SLURM_ARRAY_TASK_ID=1
+bash tRNAseq_script_BACS.slurm
 ```
 ---
 
