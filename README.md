@@ -116,7 +116,7 @@ python ${WORKDIR}/tRNAseq_count_SC.py \
 
 ### Step 3. Site filtering & spreadsheet output (CSV → final Ψ table)
 
-Before running, edit `Filter_spreadsheet_demo.R` and set a valid working directory (e.g. change `setwd("")` to your path, and ensure the demo CSV files are in that folder).
+Before running, edit `Filter_spreadsheet.R` and set a valid working directory (e.g. change `setwd("")` to your path, and ensure the demo CSV files are in that folder).
 
 ```bash
 Rscript ${WORKDIR}/Filter_spreadsheet.R
