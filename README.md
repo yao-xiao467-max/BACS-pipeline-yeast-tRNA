@@ -457,7 +457,7 @@ Rscript Filter_spreadsheet.R
 
 ## Method reference
 
-* Xu H, et al. (2024). (BACS original paper; fill in full citation here.)
+* Xu, H., Kong, L., Cheng, J., Al Moussawi, K., Chen, X., Iqbal, A., Wing, P.A.C., Harris, J.M., Tsukuda, S., Embarc-Buh, A. et al. (2024) Absolute quantitative and base-resolution sequencing reveals comprehensive landscape of pseudouridine across the human transcriptome. Nat Methods, 21, 2024-2033.
 
 ## Citation
 
