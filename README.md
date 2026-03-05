@@ -383,8 +383,6 @@ This script applies the following filters at each position:
   * **T→C rate ≤ 4%** *or* **T→C count ≤ 2**, and
   * **T→R rate ≤ 10%** (R = A or G).
 
----
-
 ### Key code blocks you may want to edit
 
 #### (A) Candidate site filter (BA group) and background filter (NC group)
@@ -447,8 +445,6 @@ convert_to_psi <- function(t2c_pct, sample) {
   }
 }
 ```
-
----
 
 ### Run Step 3
 
